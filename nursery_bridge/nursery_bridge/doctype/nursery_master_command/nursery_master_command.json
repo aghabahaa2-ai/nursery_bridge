@@ -1,0 +1,34 @@
+{
+ "doctype": "DocType",
+ "name": "Nursery Master Command",
+ "module": "Nursery Bridge",
+ "engine": "InnoDB",
+ "autoname": "prompt",
+ "field_order": [
+  "fingerprint",
+  "reference"
+ ],
+ "fields": [
+  {
+   "fieldname": "fingerprint",
+   "label": "Request fingerprint",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "reference",
+   "label": "Document name",
+   "fieldtype": "Data",
+   "read_only": 1
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC"
+}
